@@ -1,0 +1,9 @@
+# sounds I don't have permission to share on their own
+assets/music/
+assets/sounds/
+
+# my personal save file
+shrypho_save.json
+
+# files Python makes by itself
+__pycache__/
